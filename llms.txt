@@ -10,7 +10,7 @@
 - Home: https://www.alphakore.org/
 - Careers: https://www.alphakore.org/careers.html
 - Contact: https://www.alphakore.org/contact.html
-- Terms and Conditions: https://www.alphakore.org/terms.html
+- Cookies: https://www.alphakore.org/cookies.html
 
 ## Contact
 - Email: contactus@alphakore.org

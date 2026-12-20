@@ -894,3 +894,13 @@ footer.reveal .marq { border: 0 !important; -webkit-mask-image: none; mask-image
   #tmq .ttrack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #tmq .ttrack .tk { display: grid; grid-template-columns: minmax(0, 42%) minmax(0, 1fr); gap: 20px; align-items: start; }
 }
+
+/* cookie notice + the same choice on cookies.html */
+.cknote { position: fixed; z-index: 50; left: 16px; bottom: 16px; width: min(360px, calc(100% - 32px)); padding: 16px; border-radius: 18px; background: #fff; color: var(--ink); box-shadow: 0 0 0 1px rgba(20,20,18,.08), 0 20px 44px -18px rgba(0,0,0,.4); font: 400 14px/1.5 var(--sans); }
+.cknote a { text-decoration: underline; text-underline-offset: 3px; }
+.cknote div { display: flex; gap: 8px; margin-top: 12px; }
+.cknote button, .ckset button { flex: 1; height: 44px; padding: 0 18px; border: 0; border-radius: 99px; cursor: pointer; font: 500 14px var(--sans); color: var(--ink); background: var(--bg); }
+.cknote button:hover, .ckset button:hover { background: var(--line); }
+.ckset { margin-top: 32px; padding: 20px; border-radius: 18px; background: #fff; max-width: 560px; }
+.ckset div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+@media print { .cknote { display: none; } }
